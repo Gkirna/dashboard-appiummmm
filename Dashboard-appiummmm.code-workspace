@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Payments"
+		},
+		{
+			"path": "../Reservation"
+		},
+		{
+			"path": "../testcases"
+		},
+		{
+			"path": "../Status"
+		}
+	]
+}
